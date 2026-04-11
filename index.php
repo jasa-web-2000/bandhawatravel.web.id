@@ -1,13 +1,13 @@
 <?php
 
-// $domain = 'http://192.168.1.7/bandhawatravel.web.id/';
+// $domain = 'http://192.168.1.8/bandhawatravel.web.id/';
 $domain = 'https://bandhawatravel.web.id/';
 $brand = 'Bandhawa Travel';
-// $logoShared = 'src/img/harga-travel.jpg';
+$logoShared = 'src/img/rute-travel.jpg';
 $logo = 'src/img/logo.png';
 $logoPanjang = 'src/img/logo.png';
-$title = $brand . " Rute Cianjur, Sukabumi, Jabodetabek & Bandara";
-$desc = $brand . " adalah layanan jasa transportasi travel terbaik yang melayani rute Cianjur, Sukabumi, Jabodetabek & Bandara dengan sistem door to door. Pesan sekarang untuk pengalaman perjalanan yang nyaman dan aman.";
+$title = $brand . " - Rute Seluruh Jawa Bali";
+$desc = $brand . " adalah layanan jasa transportasi travel terbaik yang melayani rute Cianjur, Sukabumi, Jabodetabek, Bandara, Bandung, Semarang, Solo, Surabaya, Banyuwangi, hingga Bali. Pesan sekarang untuk pengalaman perjalanan yang nyaman dan aman.";
 $telp = '0811-2286-1998';
 // $telp2 = '0857-9190-4615';
 $alamat = 'Perumahan Bumi Tirta Nirwana, Blok L3 No. 6, Gekbrong, Kabupaten Cianjur, Jawa Barat';
@@ -53,52 +53,207 @@ $menu = [
 
 
 $rute = [
-  "Travel Cianjur Jakarta",
-  "Travel Cianjur Bandara",
-  "Travel Cianjur Bogor",
-  "Travel Cianjur Depok",
-  "Travel Cianjur Tangerang",
-  "Travel Cianjur Bekasi",
+  "Travel Bandara Bali",
+  "Travel Jakarta Bali",
+  "Travel Bogor Bali",
+  "Travel Depok Bali",
+  "Travel Tangerang Bali",
+  "Travel Bekasi Bali",
+  "Travel Sukabumi Bali",
+  "Travel Cianjur Bali",
+  "Travel Bandung Bali",
+  "Travel Solo Bali",
+  "Travel Semarang Bali",
+  "Travel Surabaya Bali",
+  "Travel Banyuwangi Bali",
 
-  "Travel Sukabumi Jakarta",
-  "Travel Sukabumi Bandara",
-  "Travel Sukabumi Bogor",
-  "Travel Sukabumi Depok",
-  "Travel Sukabumi Tangerang",
-  "Travel Sukabumi Bekasi",
+  "Travel Bandara Banyuwangi",
+  "Travel Jakarta Banyuwangi",
+  "Travel Bogor Banyuwangi",
+  "Travel Depok Banyuwangi",
+  "Travel Tangerang Banyuwangi",
+  "Travel Bekasi Banyuwangi",
+  "Travel Sukabumi Banyuwangi",
+  "Travel Cianjur Banyuwangi",
+  "Travel Bandung Banyuwangi",
+  "Travel Solo Banyuwangi",
+  "Travel Semarang Banyuwangi",
+  "Travel Surabaya Banyuwangi",
 
-  "Travel Jakarta Cianjur",
+  "Travel Bandara Surabaya",
+  "Travel Jakarta Surabaya",
+  "Travel Bogor Surabaya",
+  "Travel Depok Surabaya",
+  "Travel Tangerang Surabaya",
+  "Travel Bekasi Surabaya",
+  "Travel Sukabumi Surabaya",
+  "Travel Cianjur Surabaya",
+  "Travel Bandung Surabaya",
+  "Travel Solo Surabaya",
+  "Travel Semarang Surabaya",
+
+  "Travel Bandara Semarang",
+  "Travel Jakarta Semarang",
+  "Travel Bogor Semarang",
+  "Travel Depok Semarang",
+  "Travel Tangerang Semarang",
+  "Travel Bekasi Semarang",
+  "Travel Sukabumi Semarang",
+  "Travel Cianjur Semarang",
+  "Travel Bandung Semarang",
+  "Travel Solo Semarang",
+
+  "Travel Bandara Solo",
+  "Travel Jakarta Solo",
+  "Travel Bogor Solo",
+  "Travel Depok Solo",
+  "Travel Tangerang Solo",
+  "Travel Bekasi Solo",
+  "Travel Sukabumi Solo",
+  "Travel Cianjur Solo",
+  "Travel Bandung Solo",
+
+  "Travel Bandara Bandung",
+  "Travel Jakarta Bandung",
+  "Travel Bogor Bandung",
+  "Travel Depok Bandung",
+  "Travel Tangerang Bandung",
+  "Travel Bekasi Bandung",
+  "Travel Sukabumi Bandung",
+  "Travel Cianjur Bandung",
+
   "Travel Bandara Cianjur",
+  "Travel Jakarta Cianjur",
   "Travel Bogor Cianjur",
   "Travel Depok Cianjur",
   "Travel Tangerang Cianjur",
   "Travel Bekasi Cianjur",
 
-  "Travel Jakarta Sukabumi",
   "Travel Bandara Sukabumi",
+  "Travel Jakarta Sukabumi",
   "Travel Bogor Sukabumi",
   "Travel Depok Sukabumi",
   "Travel Tangerang Sukabumi",
   "Travel Bekasi Sukabumi",
 
+  // 
+
+  "Travel Bali Bandara",
+  "Travel Bali Jakarta",
+  "Travel Bali Bogor",
+  "Travel Bali Depok",
+  "Travel Bali Tangerang",
+  "Travel Bali Bekasi",
+  "Travel Bali Sukabumi",
+  "Travel Bali Cianjur",
+  "Travel Bali Bandung",
+  "Travel Bali Solo",
+  "Travel Bali Semarang",
+  "Travel Bali Surabaya",
+  "Travel Bali Banyuwangi",
+
+  "Travel Banyuwangi Bandara",
+  "Travel Banyuwangi Jakarta",
+  "Travel Banyuwangi Bogor",
+  "Travel Banyuwangi Depok",
+  "Travel Banyuwangi Tangerang",
+  "Travel Banyuwangi Bekasi",
+  "Travel Banyuwangi Sukabumi",
+  "Travel Banyuwangi Cianjur",
+  "Travel Banyuwangi Bandung",
+  "Travel Banyuwangi Solo",
+  "Travel Banyuwangi Semarang",
+  "Travel Banyuwangi Surabaya",
+
+  "Travel Surabaya Bandara",
+  "Travel Surabaya Jakarta",
+  "Travel Surabaya Bogor",
+  "Travel Surabaya Depok",
+  "Travel Surabaya Tangerang",
+  "Travel Surabaya Bekasi",
+  "Travel Surabaya Sukabumi",
+  "Travel Surabaya Cianjur",
+  "Travel Surabaya Bandung",
+  "Travel Surabaya Solo",
+  "Travel Surabaya Semarang",
+
+  "Travel Semarang Bandara",
+  "Travel Semarang Jakarta",
+  "Travel Semarang Bogor",
+  "Travel Semarang Depok",
+  "Travel Semarang Tangerang",
+  "Travel Semarang Bekasi",
+  "Travel Semarang Sukabumi",
+  "Travel Semarang Cianjur",
+  "Travel Semarang Bandung",
+  "Travel Semarang Solo",
+
+  "Travel Solo Bandara",
+  "Travel Solo Jakarta",
+  "Travel Solo Bogor",
+  "Travel Solo Depok",
+  "Travel Solo Tangerang",
+  "Travel Solo Bekasi",
+  "Travel Solo Sukabumi",
+  "Travel Solo Cianjur",
+  "Travel Solo Bandung",
+
+  "Travel Bandung Bandara",
+  "Travel Bandung Jakarta",
+  "Travel Bandung Bogor",
+  "Travel Bandung Depok",
+  "Travel Bandung Tangerang",
+  "Travel Bandung Bekasi",
+  "Travel Bandung Sukabumi",
+  "Travel Bandung Cianjur",
+
+  "Travel Cianjur Bandara",
+  "Travel Cianjur Jakarta",
+  "Travel Cianjur Bogor",
+  "Travel Cianjur Depok",
+  "Travel Cianjur Tangerang",
+  "Travel Cianjur Bekasi",
+
+  "Travel Sukabumi Bandara",
+  "Travel Sukabumi Jakarta",
+  "Travel Sukabumi Bogor",
+  "Travel Sukabumi Depok",
+  "Travel Sukabumi Tangerang",
+  "Travel Sukabumi Bekasi",
 ];
 
 $kota = [
   [
-    'Cianjur',
+    'Travel Cianjur',
     'cianjur.jpg',
   ],
   [
-    'Sukabumi',
+    'Travel Sukabumi',
     'sukabumi.jpg',
   ],
   [
-    'Jakarta',
+    'Travel Jakarta',
     'jakarta.jpg',
   ],
   [
-    'Depok',
-    'depok.jpg',
+    'Travel Bandung',
+    'bandung.jpg',
+  ],
+  [
+    'Travel Semarang',
+    'semarang.jpg',
+  ],
+  [
+    'Travel Surabaya',
+    'surabaya.jpg',
+  ],
+  [
+    'Travel Banyuwangi',
+    'banyuwangi.jpg',
+  ],
+  [
+    'Travel Bali',
+    'bali.jpg',
   ],
 ];
 
@@ -300,13 +455,7 @@ $harga = [
 
   <main class="overflow-x-hidden">
 
-    <?php if (isset($logoShared)): ?>
-      <div class="container !mb-5 lg:!mb-10">
-        <a href="<?= $link_whatsapp ?>" target="_blank" rel="nofollow">
-          <img src="<?= $domain . $logoShared ?>" class="mx-auto rounded-lg w-full" alt="Harga Travel">
-        </a>
-      </div>
-    <?php endif; ?>
+
 
     <!-- Hero Section -->
     <section class="container">
@@ -484,6 +633,16 @@ $harga = [
     </section>
     <!-- Hero Section -->
 
+
+    <?php if (isset($logoShared)): ?>
+      <div class="container my-20">
+        <a href="<?= $link_whatsapp ?>" target="_blank" rel="nofollow">
+          <img src="<?= $domain . $logoShared ?>" class="border-b-8 border-primary mx-auto rounded-lg w-full" alt="<?= $brand ?>">
+        </a>
+      </div>
+    <?php endif; ?>
+
+
     <!-- Rute Travel -->
     <!-- <section class="container my-20" id="harga-travel">
       <div class="">
@@ -540,28 +699,25 @@ $harga = [
         <div
           class="grid grid-cols-12 gap-x-5 gap-y-7 [&>div]:col-span-12 [&>div]:sm:col-span-6 [&>div]:md:col-span-4 [&>div]:lg:col-span-3 [&>div]:rounded-xl [&>div]:border [&>div]:shadow-xl [&>div]:overflow-hidden [&>div]:bg-white [&>div]:relative [&>div>a]:absolute [&>div>a]:inset-0 [&_img]:border-b [&>div_div]:p-4 [&>div_div]:md:px-5 [&>div_div]:lg:px-6 [&_h3]:line-clamp-3 [&_h3]:text-[15px] [&_h3]:font-semibold [&_h3]:text-slate-700 [&_h3]:z-10 [&_h3]:relative [&_h3]:cursor-pointer">
           <?php if (count($rute) > 0) : ?>
-            <?php foreach ($rute as $item) : ?>
+            <?php foreach ($rute as $key => $item) : ?>
               <div class="">
-                <a
-                  target="_blank"
-                  title="<?= 'rute ' . $item ?>"
-                  href="<?= $link_whatsapp ?>!"
-                  class=""></a>
-                <img
-                  src="<?= $domain ?>src/img/rute-travel.jpg"
-                  width="100%"
-                  height="100%"
-                  loading="lazy"
-                  alt="<?= 'rute ' . $item ?>"
-                  class="" />
-                <div class="">
-                  <h3 class="!line-clamp-1 block whitespace-nowrap">
-                    <?= $item ?>
-                  </h3>
-                  <p class="text-sm opacity-80 my-2 !line-clamp-3">Rekomendasi <?= $item ?> pp dengan sistem door to door dan perjalanan via tol.</p>
-                  <a target="_blank" href="<?= $link_whatsapp ?>" class="bg-primary hover:!bg-primary-hover text-slate-100 block text-center text-sm mt-3 rounded p-2 relative">Pesan Travel</a>
+                <a target="_blank" class="inset-0" href="<?= $link_whatsapp ?>"></a>
+                <div class="flex !p-2 items-center">
+                  <div class="text-white border rounded-md bg-primary h-min">
+                    <p class="text-xl"><?= $key + 1 ?></p>
+                  </div>
+                  <div class="w-full !py-0 !px-2">
+                    <h3 class="leading-[22px]"><?= $item ?></h3>
+                    <p class="text-sm">Bisa nego!</p>
+                  </div>
+                  <a href="<?= $link_whatsapp ?>" target="_blank" class="bg-green-700 hover:bg-green-600 transition-all duration-700 rounded-full p-2 !relative h-min">
+                    <svg aria-hidden="true" role="img" viewBox="0 0 448 512" xmlns="http://www.w3.org/2000/svg" class="size-7">
+                      <path class="fill-slate-200" d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"></path>
+                    </svg>
+                  </a>
                 </div>
               </div>
+
             <?php endforeach; ?>
           <?php endif; ?>
         </div>
