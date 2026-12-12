@@ -1,13 +1,13 @@
 <?php
 
-// $domain = 'http://192.168.1.8/bandhawatravel.web.id/';
+// $domain = 'http://localhost/bandhawatravel.web.id/';
 $domain = 'https://bandhawatravel.web.id/';
 $brand = 'Bandhawa Travel';
 $logoShared = 'src/img/rute-travel.jpg';
 $logo = 'src/img/logo.png';
 $logoPanjang = 'src/img/logo.png';
-$title = $brand . " - Rute Seluruh Jawa Bali";
-$desc = $brand . " adalah layanan jasa transportasi travel terbaik yang melayani rute Cianjur, Sukabumi, Jabodetabek, Bandara, Bandung, Semarang, Solo, Surabaya, Banyuwangi, hingga Bali. Pesan sekarang untuk pengalaman perjalanan yang nyaman dan aman.";
+$title = $brand . " - Rute Cianjur Sukabumi Jabodetabek";
+$desc = $brand . " adalah layanan jasa transportasi travel terbaik yang melayani rute Cianjur, Sukabumi, Jakarta, Bogor, Depok, Tangerang, Bekasi, hingga Bandara (Jabodetabek). Pesan sekarang untuk pengalaman perjalanan yang nyaman dan aman.";
 $telp = '0811-2286-1998';
 // $telp2 = '0857-9190-4615';
 $alamat = 'Perumahan Bumi Tirta Nirwana, Blok L3 No. 6, Gekbrong, Kabupaten Cianjur, Jawa Barat';
@@ -53,74 +53,74 @@ $menu = [
 
 
 $rute = [
-  "Travel Bandara Bali",
-  "Travel Jakarta Bali",
-  "Travel Bogor Bali",
-  "Travel Depok Bali",
-  "Travel Tangerang Bali",
-  "Travel Bekasi Bali",
-  "Travel Sukabumi Bali",
-  "Travel Cianjur Bali",
-  "Travel Bandung Bali",
-  "Travel Solo Bali",
-  "Travel Semarang Bali",
-  "Travel Surabaya Bali",
-  "Travel Banyuwangi Bali",
+  // "Travel Bandara Bali",
+  // "Travel Jakarta Bali",
+  // "Travel Bogor Bali",
+  // "Travel Depok Bali",
+  // "Travel Tangerang Bali",
+  // "Travel Bekasi Bali",
+  // "Travel Sukabumi Bali",
+  // "Travel Cianjur Bali",
+  // "Travel Bandung Bali",
+  // "Travel Solo Bali",
+  // "Travel Semarang Bali",
+  // "Travel Surabaya Bali",
+  // "Travel Banyuwangi Bali",
 
-  "Travel Bandara Banyuwangi",
-  "Travel Jakarta Banyuwangi",
-  "Travel Bogor Banyuwangi",
-  "Travel Depok Banyuwangi",
-  "Travel Tangerang Banyuwangi",
-  "Travel Bekasi Banyuwangi",
-  "Travel Sukabumi Banyuwangi",
-  "Travel Cianjur Banyuwangi",
-  "Travel Bandung Banyuwangi",
-  "Travel Solo Banyuwangi",
-  "Travel Semarang Banyuwangi",
-  "Travel Surabaya Banyuwangi",
+  // "Travel Bandara Banyuwangi",
+  // "Travel Jakarta Banyuwangi",
+  // "Travel Bogor Banyuwangi",
+  // "Travel Depok Banyuwangi",
+  // "Travel Tangerang Banyuwangi",
+  // "Travel Bekasi Banyuwangi",
+  // "Travel Sukabumi Banyuwangi",
+  // "Travel Cianjur Banyuwangi",
+  // "Travel Bandung Banyuwangi",
+  // "Travel Solo Banyuwangi",
+  // "Travel Semarang Banyuwangi",
+  // "Travel Surabaya Banyuwangi",
 
-  "Travel Bandara Surabaya",
-  "Travel Jakarta Surabaya",
-  "Travel Bogor Surabaya",
-  "Travel Depok Surabaya",
-  "Travel Tangerang Surabaya",
-  "Travel Bekasi Surabaya",
-  "Travel Sukabumi Surabaya",
-  "Travel Cianjur Surabaya",
-  "Travel Bandung Surabaya",
-  "Travel Solo Surabaya",
-  "Travel Semarang Surabaya",
+  // "Travel Bandara Surabaya",
+  // "Travel Jakarta Surabaya",
+  // "Travel Bogor Surabaya",
+  // "Travel Depok Surabaya",
+  // "Travel Tangerang Surabaya",
+  // "Travel Bekasi Surabaya",
+  // "Travel Sukabumi Surabaya",
+  // "Travel Cianjur Surabaya",
+  // "Travel Bandung Surabaya",
+  // "Travel Solo Surabaya",
+  // "Travel Semarang Surabaya",
 
-  "Travel Bandara Semarang",
-  "Travel Jakarta Semarang",
-  "Travel Bogor Semarang",
-  "Travel Depok Semarang",
-  "Travel Tangerang Semarang",
-  "Travel Bekasi Semarang",
-  "Travel Sukabumi Semarang",
-  "Travel Cianjur Semarang",
-  "Travel Bandung Semarang",
-  "Travel Solo Semarang",
+  // "Travel Bandara Semarang",
+  // "Travel Jakarta Semarang",
+  // "Travel Bogor Semarang",
+  // "Travel Depok Semarang",
+  // "Travel Tangerang Semarang",
+  // "Travel Bekasi Semarang",
+  // "Travel Sukabumi Semarang",
+  // "Travel Cianjur Semarang",
+  // "Travel Bandung Semarang",
+  // "Travel Solo Semarang",
 
-  "Travel Bandara Solo",
-  "Travel Jakarta Solo",
-  "Travel Bogor Solo",
-  "Travel Depok Solo",
-  "Travel Tangerang Solo",
-  "Travel Bekasi Solo",
-  "Travel Sukabumi Solo",
-  "Travel Cianjur Solo",
-  "Travel Bandung Solo",
+  // "Travel Bandara Solo",
+  // "Travel Jakarta Solo",
+  // "Travel Bogor Solo",
+  // "Travel Depok Solo",
+  // "Travel Tangerang Solo",
+  // "Travel Bekasi Solo",
+  // "Travel Sukabumi Solo",
+  // "Travel Cianjur Solo",
+  // "Travel Bandung Solo",
 
-  "Travel Bandara Bandung",
-  "Travel Jakarta Bandung",
-  "Travel Bogor Bandung",
-  "Travel Depok Bandung",
-  "Travel Tangerang Bandung",
-  "Travel Bekasi Bandung",
-  "Travel Sukabumi Bandung",
-  "Travel Cianjur Bandung",
+  // "Travel Bandara Bandung",
+  // "Travel Jakarta Bandung",
+  // "Travel Bogor Bandung",
+  // "Travel Depok Bandung",
+  // "Travel Tangerang Bandung",
+  // "Travel Bekasi Bandung",
+  // "Travel Sukabumi Bandung",
+  // "Travel Cianjur Bandung",
 
   "Travel Bandara Cianjur",
   "Travel Jakarta Cianjur",
@@ -138,74 +138,74 @@ $rute = [
 
   // 
 
-  "Travel Bali Bandara",
-  "Travel Bali Jakarta",
-  "Travel Bali Bogor",
-  "Travel Bali Depok",
-  "Travel Bali Tangerang",
-  "Travel Bali Bekasi",
-  "Travel Bali Sukabumi",
-  "Travel Bali Cianjur",
-  "Travel Bali Bandung",
-  "Travel Bali Solo",
-  "Travel Bali Semarang",
-  "Travel Bali Surabaya",
-  "Travel Bali Banyuwangi",
+  // "Travel Bali Bandara",
+  // "Travel Bali Jakarta",
+  // "Travel Bali Bogor",
+  // "Travel Bali Depok",
+  // "Travel Bali Tangerang",
+  // "Travel Bali Bekasi",
+  // "Travel Bali Sukabumi",
+  // "Travel Bali Cianjur",
+  // "Travel Bali Bandung",
+  // "Travel Bali Solo",
+  // "Travel Bali Semarang",
+  // "Travel Bali Surabaya",
+  // "Travel Bali Banyuwangi",
 
-  "Travel Banyuwangi Bandara",
-  "Travel Banyuwangi Jakarta",
-  "Travel Banyuwangi Bogor",
-  "Travel Banyuwangi Depok",
-  "Travel Banyuwangi Tangerang",
-  "Travel Banyuwangi Bekasi",
-  "Travel Banyuwangi Sukabumi",
-  "Travel Banyuwangi Cianjur",
-  "Travel Banyuwangi Bandung",
-  "Travel Banyuwangi Solo",
-  "Travel Banyuwangi Semarang",
-  "Travel Banyuwangi Surabaya",
+  // "Travel Banyuwangi Bandara",
+  // "Travel Banyuwangi Jakarta",
+  // "Travel Banyuwangi Bogor",
+  // "Travel Banyuwangi Depok",
+  // "Travel Banyuwangi Tangerang",
+  // "Travel Banyuwangi Bekasi",
+  // "Travel Banyuwangi Sukabumi",
+  // "Travel Banyuwangi Cianjur",
+  // "Travel Banyuwangi Bandung",
+  // "Travel Banyuwangi Solo",
+  // "Travel Banyuwangi Semarang",
+  // "Travel Banyuwangi Surabaya",
 
-  "Travel Surabaya Bandara",
-  "Travel Surabaya Jakarta",
-  "Travel Surabaya Bogor",
-  "Travel Surabaya Depok",
-  "Travel Surabaya Tangerang",
-  "Travel Surabaya Bekasi",
-  "Travel Surabaya Sukabumi",
-  "Travel Surabaya Cianjur",
-  "Travel Surabaya Bandung",
-  "Travel Surabaya Solo",
-  "Travel Surabaya Semarang",
+  // "Travel Surabaya Bandara",
+  // "Travel Surabaya Jakarta",
+  // "Travel Surabaya Bogor",
+  // "Travel Surabaya Depok",
+  // "Travel Surabaya Tangerang",
+  // "Travel Surabaya Bekasi",
+  // "Travel Surabaya Sukabumi",
+  // "Travel Surabaya Cianjur",
+  // "Travel Surabaya Bandung",
+  // "Travel Surabaya Solo",
+  // "Travel Surabaya Semarang",
 
-  "Travel Semarang Bandara",
-  "Travel Semarang Jakarta",
-  "Travel Semarang Bogor",
-  "Travel Semarang Depok",
-  "Travel Semarang Tangerang",
-  "Travel Semarang Bekasi",
-  "Travel Semarang Sukabumi",
-  "Travel Semarang Cianjur",
-  "Travel Semarang Bandung",
-  "Travel Semarang Solo",
+  // "Travel Semarang Bandara",
+  // "Travel Semarang Jakarta",
+  // "Travel Semarang Bogor",
+  // "Travel Semarang Depok",
+  // "Travel Semarang Tangerang",
+  // "Travel Semarang Bekasi",
+  // "Travel Semarang Sukabumi",
+  // "Travel Semarang Cianjur",
+  // "Travel Semarang Bandung",
+  // "Travel Semarang Solo",
 
-  "Travel Solo Bandara",
-  "Travel Solo Jakarta",
-  "Travel Solo Bogor",
-  "Travel Solo Depok",
-  "Travel Solo Tangerang",
-  "Travel Solo Bekasi",
-  "Travel Solo Sukabumi",
-  "Travel Solo Cianjur",
-  "Travel Solo Bandung",
+  // "Travel Solo Bandara",
+  // "Travel Solo Jakarta",
+  // "Travel Solo Bogor",
+  // "Travel Solo Depok",
+  // "Travel Solo Tangerang",
+  // "Travel Solo Bekasi",
+  // "Travel Solo Sukabumi",
+  // "Travel Solo Cianjur",
+  // "Travel Solo Bandung",
 
-  "Travel Bandung Bandara",
-  "Travel Bandung Jakarta",
-  "Travel Bandung Bogor",
-  "Travel Bandung Depok",
-  "Travel Bandung Tangerang",
-  "Travel Bandung Bekasi",
-  "Travel Bandung Sukabumi",
-  "Travel Bandung Cianjur",
+  // "Travel Bandung Bandara",
+  // "Travel Bandung Jakarta",
+  // "Travel Bandung Bogor",
+  // "Travel Bandung Depok",
+  // "Travel Bandung Tangerang",
+  // "Travel Bandung Bekasi",
+  // "Travel Bandung Sukabumi",
+  // "Travel Bandung Cianjur",
 
   "Travel Cianjur Bandara",
   "Travel Cianjur Jakarta",
@@ -236,25 +236,25 @@ $kota = [
     'jakarta.jpg',
   ],
   [
-    'Travel Bandung',
-    'bandung.jpg',
+    'Travel Depok',
+    'depok.jpg',
   ],
-  [
-    'Travel Semarang',
-    'semarang.jpg',
-  ],
-  [
-    'Travel Surabaya',
-    'surabaya.jpg',
-  ],
-  [
-    'Travel Banyuwangi',
-    'banyuwangi.jpg',
-  ],
-  [
-    'Travel Bali',
-    'bali.jpg',
-  ],
+  // [
+  //   'Travel Semarang',
+  //   'semarang.jpg',
+  // ],
+  // [
+  //   'Travel Surabaya',
+  //   'surabaya.jpg',
+  // ],
+  // [
+  //   'Travel Banyuwangi',
+  //   'banyuwangi.jpg',
+  // ],
+  // [
+  //   'Travel Bali',
+  //   'bali.jpg',
+  // ],
 ];
 
 $galeri = [
@@ -527,6 +527,7 @@ $harga = [
                     class="block cursor-pointer font-medium">Nama anda</label>
                   <div class="mt-1">
                     <input
+                      required
                       type="text"
                       requiblue
                       name="nama"
@@ -543,6 +544,7 @@ $harga = [
                       class="block cursor-pointer font-medium">Asal</label>
                     <div class="mt-1">
                       <input
+                        required
                         type="text"
                         requiblue
                         name="asal"
@@ -557,6 +559,7 @@ $harga = [
                       class="block cursor-pointer font-medium">Tujuan</label>
                     <div class="mt-1">
                       <input
+                        required
                         type="text"
                         requiblue
                         name="tujuan"
@@ -595,6 +598,7 @@ $harga = [
                       class="block cursor-pointer font-medium">Nomor Whatsapp</label>
                     <div class="mt-1">
                       <input
+                      required
                         min="08"
                         type="number"
                         requiblue
